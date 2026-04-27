@@ -1,0 +1,35 @@
+- id: simple_object
+  tier: 1
+  text: "a weathered leather journal resting on a moss-covered stone, single shaft of sunlight cutting through forest canopy, photorealistic, 8K"
+
+- id: atmospheric_scene
+  tier: 2
+  text: "abandoned Japanese train station at 3am, flickering fluorescent light reflecting on wet platform tiles, a lone vending machine glowing orange, fog drifting in, cinematic wide shot"
+
+- id: complex_multi_subject
+  tier: 3
+  text: "aerial view of a Moroccan rooftop at sunset — terracotta pots overflowing with bougainvillea, a cat sleeping in a doorway, geometric tilework, distant call to prayer towers, golden hour, high detail"
+
+- id: text_in_image
+  tier: 4
+  text: "a vintage hand-painted storefront sign reading 'EST. 1923 BARBER SHOP' peeling slightly, brick wall, late afternoon sunlight, photorealistic street photography"
+
+- id: fine_detail
+  tier: 5
+  text: "extreme macro of a human eye iris, copper and amber flecks, light refracting through the lens, visible capillaries, clinical sharpness, high magnification photography"
+
+- id: stylized
+  tier: 6
+  text: "ukiyo-e woodblock print style — Mount Fuji reflected in a neon-lit Tokyo bay at night, shinkansen crossing the frame, merging Edo-period art with modern Japan"
+
+- id: peaceful_scenery_reel
+  tier: 7
+  text: "serene misty lake at sunrise, ancient pine trees reflected in still water, soft golden light, cinematic vertical composition, ultra-detailed, photorealistic"
+  height: 1344
+  width: 768
+
+- id: weightlifting_campaign_reel
+  tier: 7
+  text: "powerful female athlete mid-deadlift in a moody industrial gym, dramatic side lighting, chalk dust flying, motivational energy, bold vertical crop, photorealistic commercial photography"
+  height: 1344
+  width: 768
